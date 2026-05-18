@@ -1,5 +1,4 @@
-```markdown
-# 📝 Pengembangan Aplikasi Todo List - LatihanResponsi PBO IF-E
+# 📝 Pengembangan Aplikasi Todo List - Latihan Responsi PBO IF-E
 
 Halo! Repositori ini berisi hasil modifikasi dan pengembangan dari aplikasi desktop **"Todo List"** berbasis Java Swing. Proyek ini diselesaikan untuk memenuhi kriteria latihan responsi mata kuliah Pemrograman Berorientasi Objek (PBO).
 
@@ -7,7 +6,7 @@ Di sini, fokus utamanya adalah mengubah sistem penyimpanan data yang tadinya cum
 
 ---
 
-##Apa Saja yang Diubah & Ditambahkan?
+##  Apa Saja yang Diubah & Ditambahkan?
 
 Berikut adalah rincian komponen baru yang ditambahkan serta perubahan yang dilakukan di dalam proyek:
 
@@ -38,7 +37,7 @@ Berikut adalah rincian komponen baru yang ditambahkan serta perubahan yang dilak
 
 ## 📊 Struktur Database (MySQL)
 
-Untuk menjalankan aplikasi ini, silakan buat database di MySQL (via phpMyAdmin atau CLI) menggunakan struktur tabel berikut:
+Untuk menjalankan aplikasi ini, saya membuat database di MySQL menggunakan struktur tabel berikut:
 
 ```sql
 CREATE DATABASE todolist;
